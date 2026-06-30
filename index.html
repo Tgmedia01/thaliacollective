@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thalia Collective | Bespoke Music Production</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cormorant Garamond (Serif) & Inter (Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        luxury: {
+                            black: '#0D0D0D',
+                            gold: '#D4AF37',
+                            goldHover: '#AA882C',
+                            stone: '#1A1A1A',
+                            muted: '#A3A3A3',
+                            cream: '#FAFAFA'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .letter-spacing-luxury { letter-spacing: 0.25em; }
+        .letter-spacing-wide { letter-spacing: 0.15em; }
+    </style>
+</head>
+<body class="bg-luxury-black text-luxury-cream font-sans antialiased selection:bg-luxury-gold selection:text-luxury-black">
+
+    <!-- Global Layout Frame (Adds a premium editorial border around the site on desktop) -->
+    <div class="hidden lg:block fixed inset-4 border border-white/5 pointer-events-none z-50"></div>
+
+    <!-- Header / Navigation -->
+    <header class="fixed top-0 w-full z-40 bg-luxury-black/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 h-24 flex items-center justify-between">
+            <a href="#" class="font-serif text-2xl tracking-[0.3em] font-light text-luxury-cream hover:text-luxury-gold transition-colors duration-300">
+                THALIA COLLECTIVE
+            </a>
+            <nav class="hidden md:flex items-center space-x-10 text-xs tracking-widest uppercase font-light text-luxury-muted">
+                <a href="#philosophy" class="hover:text-luxury-cream transition-colors duration-300">Philosophy</a>
+                <a href="#experiences" class="hover:text-luxury-cream transition-colors duration-300">Experiences</a>
+                <a href="#testimonials" class="hover:text-luxury-cream transition-colors duration-300">Notes</a>
+                <a href="#inquire" class="inline-block px-5 py-2.5 border border-luxury-gold text-luxury-gold hover:bg-luxury-gold hover:text-luxury-black transition-all duration-500 ease-in-out">
+                    Inquire
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen flex items-center justify-center pt-24 overflow-hidden">
+        <!-- Optional: Replace background color with a slow-motion elegant video element -->
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-neutral-900 via-luxury-black to-luxury-black opacity-80 z-0"></div>
+        
+        <div class="relative z-10 max-w-4xl mx-auto px-6 text-center">
+            <span class="text-xs uppercase tracking-[0.4em] text-luxury-gold font-light inline-block mb-6">
+                Live Acoustic Architecture
+            </span>
+            <h1 class="font-serif text-5xl md:text-7xl lg:text-8xl font-light tracking-wide leading-tight mb-8">
+                Bespoke production.<br>
+                <span class="italic font-light text-neutral-400">Sophisticated atmospheres.</span>
+            </h1>
+            <p class="text-sm md:text-lg text-luxury-muted font-light max-w-xl mx-auto mb-12 leading-relaxed tracking-wide">
+                Curating elite musical landscapes and custom entertainment frameworks for high-end celebrations worldwide.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+                <a href="#inquire" class="w-full sm:w-auto px-8 py-4 bg-luxury-cream text-luxury-black uppercase tracking-widest text-xs font-medium hover:bg-luxury-gold hover:text-luxury-black transition-colors duration-500">
+                    Secure Your Date
+                </a>
+                <a href="#experiences" class="w-full sm:w-auto px-8 py-4 border border-white/20 uppercase tracking-widest text-xs font-light text-luxury-cream hover:border-luxury-cream transition-colors duration-500">
+                    Explore Offerings
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-50">
+            <span class="text-[9px] uppercase tracking-[0.3em] font-light">Scroll</span>
+            <div class="w-[1px] h-12 bg-gradient-to-b from-luxury-cream to-transparent"></div>
+        </div>
+    </section>
+
+    <!-- Section: Philosophy -->
+    <section id="philosophy" class="py-32 border-t border-white/5 bg-luxury-black relative">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <span class="text-xs uppercase tracking-[0.3em] text-luxury-muted font-light inline-block mb-8">— Our Ethos</span>
+            <h2 class="font-serif text-3xl md:text-5xl font-light leading-relaxed italic text-neutral-200">
+                "The true standard of our excellence is found in the lingering emotions our clients experience long after the final note is played."
+            </h2>
+        </div>
+    </section>
+
+    <!-- Section: Signature Experiences -->
+    <section id="experiences" class="py-32 bg-luxury-stone border-t border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6">
+            
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-20">
+                <div>
+                    <span class="text-xs uppercase tracking-[0.3em] text-luxury-gold font-light inline-block mb-3">Curated Portfolios</span>
+                    <h3 class="font-serif text-4xl md:text-5xl font-light tracking-wide">Signature Experiences</h3>
+                </div>
+                <p class="text-sm text-luxury-muted max-w-md font-light mt-4 md:mt-0 leading-relaxed">
+                    Every performance is scored from the ground up, tailored exactly to the visual design and emotional arc of your event.
+                </p>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                
+                <!-- Card 1: Weddings -->
+                <div class="group border border-white/5 bg-luxury-black p-10 hover:border-luxury-gold/30 transition-all duration-500 flex flex-col justify-between min-h-[400px]">
+                    <div>
+                        <span class="font-serif text-xs italic text-luxury-gold block mb-6">01 / Preeminent</span>
+                        <h4 class="font-serif text-3xl font-light tracking-wide mb-4 text-luxury-cream group-hover:text-luxury-gold transition-colors duration-300">Weddings</h4>
+                        <p class="text-xs text-luxury-muted font-light leading-relaxed tracking-wide">
+                            Bespoke musical curation for your most prestigious celebration. From delicate ceremony soundscapes to high-energy reception masterpieces.
+                        </p>
+                    </div>
+                    <div class="pt-8 border-t border-white/5 flex items-center justify-between">
+                        <span class="text-[10px] uppercase tracking-widest text-luxury-muted group-hover:text-luxury-cream transition-colors">Custom Ensembles</span>
+                        <svg class="w-4 h-4 text-luxury-muted group-hover:text-luxury-gold group-hover:translate-x-1 transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </div>
+                </div>
+
+                <!-- Card 2: Private Events -->
+                <div class="group border border-white/5 bg-luxury-black p-10 hover:border-luxury-gold/30 transition-all duration-500 flex flex-col justify-between min-h-[400px]">
+                    <div>
+                        <span class="font-serif text-xs italic text-luxury-gold block mb-6">02 / Intimate</span>
+                        <h4 class="font-serif text-3xl font-light tracking-wide mb-4 text-luxury-cream group-hover:text-luxury-gold transition-colors duration-300">Private Events</h4>
+                        <p class="text-xs text-luxury-muted font-light leading-relaxed tracking-wide">
+                            Artfully curated live music configurations engineered to elevate exclusive social gatherings, private estates, and milestone celebrations.
+                        </p>
+                    </div>
+                    <div class="pt-8 border-t border-white/5 flex items-center justify-between">
+                        <span class="text-[10px] uppercase tracking-widest text-luxury-muted group-hover:text-luxury-cream transition-colors">Solo to Chamber</span>
+                        <svg class="w-4 h-4 text-luxury-muted group-hover:text-luxury-gold group-hover:translate-x-1 transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </div>
+                </div>
+
+                <!-- Card 3: Corporate Galas -->
+                <div class="group border border-white/5 bg-luxury-black p-10 hover:border-luxury-gold/30 transition-all duration-500 flex flex-col justify-between min-h-[400px]">
+                    <div>
+                        <span class="font-serif text-xs italic text-luxury-gold block mb-6">03 / Experiential</span>
+                        <h4 class="font-serif text-3xl font-light tracking-wide mb-4 text-luxury-cream group-hover:text-luxury-gold transition-colors duration-300">Corporate</h4>
+                        <p class="text-xs text-luxury-muted font-light leading-relaxed tracking-wide">
+                            Sophisticated sonic branding and production solutions tailored strictly for luxury brands, high-profile corporate galas, and keynotes.
+                        </p>
+                    </div>
+                    <div class="pt-8 border-t border-white/5 flex items-center justify-between">
+                        <span class="text-[10px] uppercase tracking-widest text-luxury-muted group-hover:text-luxury-cream transition-colors">Full-Scale Production</span>
+                        <svg class="w-4 h-4 text-luxury-muted group-hover:text-luxury-gold group-hover:translate-x-1 transition-all" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Testimonials -->
+    <section id="testimonials" class="py-32 bg-luxury-black overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6">
+            <span class="text-xs uppercase tracking-[0.3em] text-luxury-gold font-light inline-block mb-16">Verified Reviews</span>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+                
+                <div class="space-y-6">
+                    <p class="font-serif text-xl font-light text-neutral-300 leading-relaxed">
+                        “The entire process was remarkably sophisticated. The talent provided was perfectly aligned with our aesthetic and transformed the evening into something truly magical.”
+                    </p>
+                    <div class="w-8 h-[1px] bg-luxury-gold/50"></div>
+                    <span class="text-xs uppercase tracking-widest block text-luxury-muted">— S. & J. Sterling, Luxury Wedding</span>
+                </div>
+
+                <div class="space-y-6">
+                    <p class="font-serif text-xl font-light text-neutral-300 leading-relaxed">
+                        “The attention to detail was unparalleled. The performance did more than just provide music; it established the heartbeat of our entire gala event.”
+                    </p>
+                    <div class="w-8 h-[1px] bg-luxury-gold/50"></div>
+                    <span class="text-xs uppercase tracking-widest block text-luxury-muted">— Executive Committee, Corporate Gala</span>
+                </div>
+
+                <div class="space-y-6">
+                    <p class="font-serif text-xl font-light text-neutral-300 leading-relaxed">
+                        “Our attendees are still raving about the ambiance. The entertainment was perfectly integrated, exceptionally polished, and very memorable.”
+                    </p>
+                    <div class="w-8 h-[1px] bg-luxury-gold/50"></div>
+                    <span class="text-xs uppercase tracking-widest block text-luxury-muted">— E. & D. Vance, Private Celebration</span>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Section: Contact Form -->
+    <section id="inquire" class="py-32 bg-luxury-stone border-t border-white/5 relative">
+        <div class="max-w-3xl mx-auto px-6">
+            
+            <div class="text-center mb-16">
+                <span class="text-xs uppercase tracking-[0.4em] text-luxury-gold font-light inline-block mb-3">Consultation Booking</span>
+                <h3 class="font-serif text-4xl md:text-5xl font-light tracking-wide mb-4">Begin Curation</h3>
+                <p class="text-xs text-luxury-muted tracking-wide font-light">Let us map out the acoustic blueprint of your next production.</p>
+            </div>
+
+            <!-- Form -->
+            <form action="#" method="POST" class="space-y-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest text-luxury-muted font-light block">Full Name *</label>
+                        <input type="text" required class="w-full bg-luxury-black border border-white/10 px-4 py-3.5 text-sm text-luxury-cream focus:outline-none focus:border-luxury-gold transition-colors font-light">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest text-luxury-muted font-light block">Email Address *</label>
+                        <input type="email" required class="w-full bg-luxury-black border border-white/10 px-4 py-3.5 text-sm text-luxury-cream focus:outline-none focus:border-luxury-gold transition-colors font-light">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest text-luxury-muted font-light block">Event Nature</label>
+                        <select class="w-full bg-luxury-black border border-white/10 px-4 py-3.5 text-sm text-luxury-cream focus:outline-none focus:border-luxury-gold transition-colors font-light appearance-none rounded-none">
+                            <option>Wedding Celebration</option>
+                            <option>Private Event / Gala</option>
+                            <option>Corporate Branding / Launch</option>
+                        </select>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-[10px] uppercase tracking-widest text-luxury-muted font-light block">Proposed Date & Location</label>
+                        <input type="text" placeholder="e.g., Nov 2026, Sydney" class="w-full bg-luxury-black border border-white/10 px-4 py-3.5 text-sm text-luxury-cream focus:outline-none focus:border-luxury-gold transition-colors font-light placeholder-neutral-700">
+                    </div>
+                </div>
+
+                <div class="space-y-2">
+                    <label class="text-[10px] uppercase tracking-widest text-luxury-muted font-light block">Describe the Sonic & Visual Aesthetic</label>
+                    <textarea rows="4" class="w-full bg-luxury-black border border-white/10 px-4 py-3.5 text-sm text-luxury-cream focus:outline-none focus:border-luxury-gold transition-colors font-light resize-none"></textarea>
+                </div>
+
+                <div class="pt-4">
+                    <button type="submit" class="w-full py-4 bg-luxury-cream text-luxury-black font-medium uppercase tracking-[0.2em] text-xs hover:bg-luxury-gold hover:text-luxury-black transition-colors duration-500 ease-in-out">
+                        Submit Inquiry Request
+                    </button>
+                </div>
+            </form>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-luxury-black py-12 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between text-[11px] tracking-widest uppercase font-light text-luxury-muted gap-6">
+            <div>
+                &copy; 2026 Thalia Collective. All rights reserved.
+            </div>
+            <div class="flex space-x-8">
+                <a href="#" class="hover:text-luxury-cream transition-colors">Instagram</a>
+                <a href="#" class="hover:text-luxury-cream transition-colors">Vimeo</a>
+                <a href="#" class="hover:text-luxury-cream transition-colors">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
